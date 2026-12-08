@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кофейня Жаровня – меню</title>
+  <meta name="description" content="Меню кофейни Жаровня: кофе и десерты. Поиск, избранное и вкладки по категориям.">
+  <meta name="keywords" content="кофейня, меню, кофе, капучино, латте, десерты, JavaScript">
+  <meta property="og:title" content="Кофейня Жаровня – меню">
+  <meta property="og:description" content="Меню кофейни: кофе и десерты, поиск, избранное и категории.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo">Ж</span>
+      <h1>Кофейня Жаровня</h1>
+    </div>
+    <div class="top-right">
+      <span class="count">Позиций в меню: <b id="count">0</b></span>
+      <button id="mode-btn" class="btn-mode">Тёмная тема</button>
+    </div>
+  </header>
+
+  <main>
+    <p id="notice" class="notice hidden" role="alert"></p>
+
+    <section class="new-item">
+      <input id="in-name" placeholder="Название позиции" aria-label="Название позиции">
+      <input id="in-type" placeholder="Категория" aria-label="Категория">
+      <input id="in-photo" placeholder="Ссылка на фото" aria-label="Ссылка на фото">
+      <button id="add">Добавить в меню</button>
+    </section>
+
+    <div class="find">
+      <input id="find" placeholder="Найти по названию или категории" aria-label="Найти по названию или категории">
+    </div>
+
+    <nav id="menu-tabs">
+      <button id="tab-all" class="tab active">Всё меню</button>
+    </nav>
+
+    <section id="menu"></section>
+  </main>
+
+  <div id="popup" class="popup hidden">
+    <div class="popup-box">
+      <button id="popup-close">Закрыть</button>
+      <img id="popup-img" src="images/espresso.webp" alt="Фото позиции">
+      <h2 id="popup-name">Название</h2>
+      <p id="popup-type" class="type"></p>
+      <p id="popup-price" class="price-big"></p>
+      <p id="popup-text"></p>
+    </div>
+  </div>
+</body>
+</html>
